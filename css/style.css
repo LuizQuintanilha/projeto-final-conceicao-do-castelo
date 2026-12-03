@@ -1,8 +1,22 @@
 /*Cabeçalho*/
 h1 {
- font-weight: bolder;
+   font-weight: bolder;
+    text-align: center;
+    color: darkgreen;
 }
 
-#lista-link {
+.lista-link {
   font-weight: bolder;
 }
+
+/*main*/
+.container {
+  text-align: center;
+   padding: 20px;
+}
+
+/*footer*/
+.rodape {
+  text-align: center;
+}
+
