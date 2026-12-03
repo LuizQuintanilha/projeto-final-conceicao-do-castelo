@@ -1,22 +1,85 @@
 /*Cabeçalho*/
-h1 {
-   font-weight: bolder;
-    text-align: center;
-    color: darkgreen;
+header {
+  text-align: center;
+  background-color: #1B4332;
+  padding: 15px 0;
+  position: relative;
 }
 
-.lista-link {
+.brasao {
+  margin: 15px 0 0 15px;
+  height: 90px;
+  width: 90px;
+  background: transparent;
+  object-fit: contain;
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  background: transparent;
+  background-color: #b0d7c7;
+  border-radius: 10%;
+  padding: 5px;
+  box-shadow: 0 0 0 3px #D8F3DC;
+  color: #FFFFFF;
+}
+
+h1 {
   font-weight: bolder;
+  text-align: center;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+header p {
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+}
+
+/*Menu de navegação*/
+.lista-link ul {
+  display: flex;
+  padding: 0;
+  margin: 0 0 20px 0 ;
+  font-weight: bolder;
+  justify-content: center;
+  color: #FFFFFF;
+  gap: 30px;
+  list-style: none;
+}
+
+.lista-link a {
+  text-decoration: none ;
+  color: #FFFFFF;
+  font-weight: bold;
 }
 
 /*main*/
+main {
+  background-image: url('../img/fundo-main.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 500px;
+  padding: 40px 20px;
+}
 .container {
+  color: #023215;
   text-align: center;
-   padding: 20px;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.imagem-portico {
+  width: 300px;
 }
 
 /*footer*/
 .rodape {
+  color: #FFFFFF;
   text-align: center;
+  background-color: #1B4332;
 }
+
 
