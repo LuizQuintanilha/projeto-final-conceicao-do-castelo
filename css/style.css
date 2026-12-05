@@ -1,85 +1,117 @@
 /*Cabeçalho*/
 header {
+  z-index: 1000;
   text-align: center;
-  background-color: #1B4332;
-  padding: 15px 0;
-  position: relative;
+  background-color: #001d11;
+  padding: 8px 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
 }
 
-.brasao {
-  margin: 15px 0 0 15px;
-  height: 90px;
-  width: 90px;
+header .brasao {
+  margin: 5px 35px;
+  height: 60px;
+  width: 60px;
   background: transparent;
   object-fit: contain;
   position: absolute;
   top: 10px;
   left: 15px;
-  background: transparent;
-  background-color: #b0d7c7;
-  border-radius: 10%;
-  padding: 5px;
-  box-shadow: 0 0 0 3px #D8F3DC;
-  color: #FFFFFF;
 }
 
-h1 {
+header h1 {
   font-weight: bolder;
   text-align: center;
-  color: #FFFFFF;
-  margin: 0;
+  color: #FFF;
+  margin: 0px;
 }
 
 header p {
-  color: #FFFFFF;
+  color: #FFF;
   text-align: center;
   margin: 0;
 }
 
 /*Menu de navegação*/
-.lista-link ul {
+header .lista-link ul {
   display: flex;
-  padding: 0;
-  margin: 0 0 20px 0 ;
-  font-weight: bolder;
-  justify-content: center;
-  color: #FFFFFF;
-  gap: 30px;
+  flex-wrap: nowrap;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  color: #FFF;
+  gap: 5px;
   list-style: none;
 }
 
-.lista-link a {
-  text-decoration: none ;
-  color: #FFFFFF;
-  font-weight: bold;
+header .lista-link a {
+  margin: 8px;
+  text-decoration: none;
+  color: #FFF;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 /*main*/
 main {
-  background-image: url('../img/fundo-main.jpg');
+  background-image: url('../img/fundo-vale-emboque.jpg');
   background-size: cover;
-  background-position: center;
   background-repeat: no-repeat;
   min-height: 500px;
-  padding: 40px 20px;
+  padding: 200px 20px;
 }
-.container {
-  color: #023215;
+
+main .container h2{
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  border: #000;
   text-align: center;
-  padding: 20px;
-  max-width: 800px;
+  padding: 15px;
+  
+  margin: 10px auto;
+}
+
+main .card-box {
+  justify-content: space-between;
+  align-items: flex-start;
+  display: flex;
+  height: auto;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  
+}
+
+main .card-box .text-card {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid#fff;
+  border-radius: 15px;
+  padding: 20px 20px;
+  flex: 1;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+main .image-card {
+  flex: 1;
   margin: 0 auto;
 }
 
-.imagem-portico {
-  width: 300px;
+main .card-box .imagem-portico {
+  border: 2px solid#fff;
+  border-radius: 15px;
+  width: 100%;
 }
 
 /*footer*/
 .rodape {
   color: #FFFFFF;
   text-align: center;
-  background-color: #1B4332;
+  background-color: #001d11;
 }
 
 
