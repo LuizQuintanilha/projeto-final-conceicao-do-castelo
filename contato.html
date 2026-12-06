@@ -10,13 +10,13 @@
 
 <body>
   <header>
-    <img src="img/brasao.png" alt="Brasão" class="brasao">
+    <img src="img/historia/brasao.png" alt="Brasão" class="brasao">
     <nav class="lista-link">
       <ul>
         <li><a href="index.html">Início</a></li>
         <li><a href="sobre.html">Sobre</a></li>
         <li><a href="roteiro.html">Roteiros</a></li>
-        <li><a href="contato.html">Planeje sua Visita</a></li>
+        <li><a href="contato.html" class="ativo">Planeje sua Visita</a></li>
       </ul>
     </nav>
     <h1>Guia Conceição do Castelo</h1>
@@ -24,11 +24,55 @@
   </header>
 
   <main>
-    <form action="cadastro">
-      <label for="Mensagem">Mensagem</label>
-    </form>
+    <div class="form-hero">
+      <h2>Planeje sua viagem</h2>
+      <p>Conheça lugares incríveis. Crie lembranças memoráveis.</p>
+      <p><b>Preencha aqui e receba um roteiro feito só pra você!</b></p>
+      
+      <div class="container">
+        <div  class="form-card-box">
+          <div class="card">
+            <form action="cadastro" id="cadastro" novalidate>
 
+              <label for="nome">Nome Completo</label>
+              <input type="text" id="nome" name="nome" placeholder="Ex: Maria" minlength="12" required>
+              <span class="erro" id="erro-name">Digite seu nome completo.</span>
 
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" required>
+              <span class="erro" id="erro-email">Informe um email válido</span>
+              
+              <label for="data">Quando você quer vir?</label>
+              <input  type="date" id="data" name="data" required>
+              <span class="erro" id="erro-data">Informa uma data</span>
+              
+              <label for="pessoas">Quantas pessoas?</label>
+              <select id="pessoas" name="pessoas" >
+                <option value="">Selecione...</option>
+                <option>1 pessoa</option>
+                <option>2 pessoas</option>
+                <option>3 a 5 pessoas</option>
+                <option>Mais de 5 pessoas</option>
+              </select>
+              <span class="erro" id="erro-pessoas">Selecione ao menos uma opção.</span>
+
+              <label for="check-list">O que você quer fazer?</label>
+              <label><input type="checkbox"> Cachoeiras</label>
+              <label><input type="checkbox"> Trilhas e Mirantes</label>
+              <label><input type="checkbox"> História e Cultura</label>
+              <label><input type="checkbox"> Comer bem / Agroturismo</label>
+
+              <label for="mensagem">Conta pra gente como é sua viagem ideal</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Ex: Quero ir com minha família, ficar 2 dias..." required minlength="10" maxlength="500"></textarea>
+              <span class="erro" id="erro-mensagem">Conta um pouquinho mais, mínimo 10 letras</span>
+
+              <button type="submit">Quero meu roteiro!</button>
+              <p id="msg-sucesso" style="display:none; color: #c8f7c5;"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+      </div>
   </main>
   
   <footer>
